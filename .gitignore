@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+.env
+.env.*
+*.http.user
+*.log
+*.suo
+*.user
+.vs/
+.vscode/
+.idea/
+.DS_Store
+appsettings.Local.json
